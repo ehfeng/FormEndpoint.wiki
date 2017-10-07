@@ -7,6 +7,7 @@ FormValidation (data types)
 - options: for enum, multiple, range, file
   ['one','two']
 
+```
 User
 ∟ Post (optionally associated with Form)
 ∟ Form
@@ -16,3 +17,4 @@ User
 ∟ Webhook(Destination)
 ∟ Database(Destination)
 ∟ GoogleSheet(Destination)
+```
