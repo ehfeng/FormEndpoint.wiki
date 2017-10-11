@@ -1,20 +1,21 @@
-Model Schema
-
-FormValidation (data types)
-- key
-- datatype(string)
-  'boolean', 'string', 'integer', 'email', 'url', 'enum', 'multiple', 'date', 'datetime', 'file', 'range'
-- options: for enum, multiple, range, file
-  ['one','two']
+Models
 
 ```
 User
 ∟ Post (optionally associated with Form)
-∟ Form
-  ∟ FormValidation
-  ∟ FormDestination (refers to a Destination)
+∟ Endpoint
+  ∟ EndpointValidation
+  ∟ EndpointDestination (refers to a Destination)
+∟ GoogleSheet(Destination)
 ∟ Email(Destination)
 ∟ Webhook(Destination)
 ∟ Database(Destination)
-∟ GoogleSheet(Destination)
+```
+
+```
+Event (i.e. successful delivery)
+- created (datetime)
+- type (str): "successful delivery"
+- actor_id (int): <Post.id>
+- data (JSON) {"destination", "status_code"}
 ```
