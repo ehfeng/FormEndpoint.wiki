@@ -1,5 +1,3 @@
-Models
-
 Destination are user-level auth tokens.
 EndpointDestination are specific destinations.
 
