@@ -1,5 +1,24 @@
 Models
 
+Destination are user-level auth tokens.
+EndpointDestination are specific destinations.
+
+GoogleSheet
+- Destination: OAuth token
+- EndpointDestination: Specific sheet
+
+Postgres
+- Destination: Database
+- EndpointDestination: Table
+
+Webhook
+- Destination: Nothing
+- EndpointDestination: URL
+
+Slack
+- Destination: OAuth
+- EndpointDestination: Channel
+
 ```
 User
 ∟ Post (optionally associated with Form)
