@@ -1,32 +1,33 @@
-Credentials are user-level auth tokens.
-Destination are destinations. Some are associated with credentials.
+Destination are user-level auth tokens.
+PostDestination or EndpointDestination are the many-to-many associations.
 
 GoogleSheet
-- Credential: OAuth token
-- Destination: Specific sheet
+- Destination: OAuth token
+- EndpointDestination: Specific sheet
 
 Postgres
-- Credential: Database
-- Destination: Table
+- Destination: Database
+- EndpointDestination: Table
 
 Webhook
-- Credential: Nothing
-- Destination: URL
+- Destination: Nothing
+- EndpointDestination: URL
 
 Slack
-- Credential: OAuth
-- Destination: Channel
+- Destination: OAuth credentials
+- Post or Endpoint Destination: Individual channel or url.
 
 ```
 User
-∟ Post (optionally associated with Form)
+∟ Post (optionally associated with Endpoint)
+  ∟ PostDestination
 ∟ Endpoint
   ∟ EndpointValidation
-  ∟ Destination (refers to a Destination)
-∟ GoogleSheet(Credential)
-∟ Email(Credential)
-∟ Webhook(Credential)
-∟ Database(Credential)
+  ∟ EndpointDestination (refers to a Destination)
+∟ GoogleSheet(Destination)
+∟ Email(Destination)
+∟ Webhook(Destination)
+∟ Database(Destination)
 ```
 
 ```
