@@ -1,5 +1,5 @@
-Destination are user-level auth tokens.
-EndpointDestination are specific destinations.
+Credentials are user-level auth tokens.
+Destination are destinations. Some are associated with credentials.
 
 GoogleSheet
 - Destination: OAuth token
