@@ -2,31 +2,31 @@ Credentials are user-level auth tokens.
 Destination are destinations. Some are associated with credentials.
 
 GoogleSheet
-- Destination: OAuth token
-- EndpointDestination: Specific sheet
+- Credential: OAuth token
+- Destination: Specific sheet
 
 Postgres
-- Destination: Database
-- EndpointDestination: Table
+- Credential: Database
+- Destination: Table
 
 Webhook
-- Destination: Nothing
-- EndpointDestination: URL
+- Credential: Nothing
+- Destination: URL
 
 Slack
-- Destination: OAuth
-- EndpointDestination: Channel
+- Credential: OAuth
+- Destination: Channel
 
 ```
 User
 ∟ Post (optionally associated with Form)
 ∟ Endpoint
   ∟ EndpointValidation
-  ∟ EndpointDestination (refers to a Destination)
-∟ GoogleSheet(Destination)
-∟ Email(Destination)
-∟ Webhook(Destination)
-∟ Database(Destination)
+  ∟ Destination (refers to a Destination)
+∟ GoogleSheet(Credential)
+∟ Email(Credential)
+∟ Webhook(Credential)
+∟ Database(Credential)
 ```
 
 ```
